@@ -1,51 +1,109 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=e4984a&height=120&section=header"/>
+<div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=e4984a&size=35&center=true&vCenter=true&width=1000&lines=HELLO,+I'M+LUCAS+EMANUEL;I+study+Informatics+at+IFPB;Developer+from+Parelhas,+RN;Welcome+to+my+Profile!+:%29)](https://git.io/typing-svg)
+<img src="./assets/macedev-logo-horizontal.svg" alt="Macedev" width="360" />
 
-<div align="center">  
-  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=macedo-hub&show_icons=true&count_private=true&hide_border=true&title_color=e4984a&icon_color=e4984a&text_color=D3D3D3&bg_color=1C1C1C" alt="Lucas Emanuel github stats" /> 
-  <img width="41%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=macedo-hub&layout=compact&hide_border=true&title_color=e4984a&text_color=e4984a&bg_color=1C1C1C" />
+<br>
+
+<a href="https://github.com/macedo-hub">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1400&color=2CE46B&center=true&vCenter=true&width=640&height=40&lines=Cria%C3%A7%C3%A3o+de+sites+e+aplicativos;Sites+%C2%B7+Apps+Android+%C2%B7+Solu%C3%A7%C3%B5es+sob+medida;Direto+do+Rio+Grande+do+Norte" alt="Macedev: criação de sites e aplicativos" />
+</a>
+
 </div>
 
-[![Lucas's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=macedo-hub&bg_color=000000&color=e4984a&line=e4984a&point=e4984a&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+<br>
+
+## Oi, eu sou o Lucas
+
+Eu crio **sites e aplicativos** para quem quer ter presença na internet, com um visual limpo e fácil de usar. Estudo Informática no **IFPB**, moro em Parelhas (RN) e transformo ideias em projetos que funcionam de verdade.
+
+<!-- Ajuste o texto acima com a sua voz. Está simples de propósito: serve para cliente e para quem é da área. -->
+
+<br>
+
+## O que eu faço
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3><code>&lt;/&gt;</code> Sites</h3>
+      Páginas e sistemas web que funcionam bem no celular e no computador.
+    </td>
+    <td width="33%" valign="top">
+      <h3><code>{ }</code> Apps Android</h3>
+      Aplicativos para celular, do protótipo até o app funcionando.
+    </td>
+    <td width="33%" valign="top">
+      <h3><code>&gt;_</code> Sob medida</h3>
+      Tem uma ideia ou um problema para resolver? A gente conversa e acha o caminho.
+    </td>
+  </tr>
+</table>
+
+<br>
+
+## Vamos conversar?
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=macedo-hub&theme=onedark&row=2&no-bg=true&column=3&margin-w=15&margin-h=15" />
+  <a href="https://wa.me/558499256483"><img src="https://img.shields.io/badge/WhatsApp-Chamar-2CE46B?style=for-the-badge&logo=whatsapp&logoColor=070A08" alt="Chamar no WhatsApp" /></a>
+  <a href="mailto:macedev.contato@gmail.com"><img src="https://img.shields.io/badge/E--mail-Enviar-0E1511?style=for-the-badge&logo=gmail&logoColor=2CE46B" alt="Enviar e-mail" /></a>
+  <a href="https://www.instagram.com/macedev_/"><img src="https://img.shields.io/badge/Instagram-%40macedev__-0E1511?style=for-the-badge&logo=instagram&logoColor=2CE46B" alt="Instagram @macedev_" /></a>
 </p>
 
-<div align="center">  
-<a href="https://www.instagram.com/lucass.nobregaa/" target="_blank"><img src="https://img.shields.io/badge/-Instagram%20Pessoal-%231C1C1C?style=for-the-badge&logo=instagram&logoColor=e4984a" /></a>
-<a href="https://www.instagram.com/macedo.hub/" target="_blank"><img src="https://img.shields.io/badge/-Instagram%20Projetos-%231C1C1C?style=for-the-badge&logo=instagram&logoColor=e4984a" /></a>
-<a href="https://api.whatsapp.com/send?phone=558499256483&text=Hi,%20I%20came%20across%20your%20profile%20on%20GitHub!" target="_blank"><img src="https://img.shields.io/badge/-WhatsApp-%231C1C1C?style=for-the-badge&logo=whatsapp&logoColor=e4984a" /></a>
-</div> 
+<br>
 
----
+## Projetos
 
-### 💻 Languages & Front-End:
-![Python](https://img.shields.io/badge/-Python-1C1C1C?style=for-the-badge&logo=python&logoColor=e4984a)&nbsp;
-![Java](https://img.shields.io/badge/-Java-1C1C1C?style=for-the-badge&logo=java&logoColor=e4984a)&nbsp;
-![JavaScript](https://img.shields.io/badge/-JavaScript-1C1C1C?style=for-the-badge&logo=javascript&logoColor=e4984a)&nbsp;
-![HTML5](https://img.shields.io/badge/-HTML5-1C1C1C?style=for-the-badge&logo=html5&logoColor=e4984a)&nbsp;
-![CSS3](https://img.shields.io/badge/-CSS3-1C1C1C?style=for-the-badge&logo=css3&logoColor=e4984a)&nbsp;
-![XML](https://img.shields.io/badge/-XML-1C1C1C?style=for-the-badge&logo=xml&logoColor=e4984a)&nbsp;
+<!-- CONFIRA as descrições: só a do Algoritmos veio direto do GitHub. Ajuste as demais com a sua palavra. -->
 
-### 🗄️ Databases:
-![MySQL](https://img.shields.io/badge/-MySQL-1C1C1C?style=for-the-badge&logo=mysql&logoColor=e4984a)&nbsp;
+| Projeto | O que é | Feito com |
+|---|---|---|
+| [**Studay**](https://github.com/macedo-hub/Studay) · [ver o site](https://studay.site.je) | Plataforma de estudos com foco no ENEM | HTML · PHP · JavaScript |
+| [**mapsif**](https://github.com/macedo-hub/mapsif) | Aplicativo com o mapa do campus | Java |
+| [**convertai**](https://github.com/macedo-hub/convertai) | Site de conversão | JavaScript |
+| [**o-guarani**](https://github.com/macedo-hub/o-guarani) | Projeto web | HTML |
+| [**Algoritmos**](https://github.com/macedo-hub/Algoritmos) | Exercícios de lógica de programação do curso de Informática no IFPB | Lógica |
 
-### 🧰 Tools & Environments:
-![Android Studio](https://img.shields.io/badge/-Android%20Studio-1C1C1C?style=for-the-badge&logo=android-studio&logoColor=e4984a)&nbsp;
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-1C1C1C?style=for-the-badge&logo=visual-studio-code&logoColor=e4984a)&nbsp;
-![IntelliJ IDEA](https://img.shields.io/badge/-IntelliJ%20IDEA-1C1C1C?style=for-the-badge&logo=intellij-idea&logoColor=e4984a)&nbsp;
-![Git](https://img.shields.io/badge/-Git-1C1C1C?style=for-the-badge&logo=git&logoColor=e4984a)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-1C1C1C?style=for-the-badge&logo=github&logoColor=e4984a)&nbsp;
-![Windows](https://img.shields.io/badge/-Windows-1C1C1C?style=for-the-badge&logo=windows&logoColor=e4984a)&nbsp;
-![LibreOffice](https://img.shields.io/badge/-LibreOffice-1C1C1C?style=for-the-badge&logo=libreoffice&logoColor=e4984a)&nbsp;
+<br>
 
----
+<details>
+<summary><b>&gt;_ Para quem é da área</b> · stack e detalhes técnicos <code>$ fetch</code></summary>
+<br>
+
+```
+lucas@macedev:~$ fetch
+
+   ┌──────────────┐     lucas@macedev
+   │ >_           │     --------------------------------------
+   │              │     OS      Debian GNU/Linux
+   │   macedev    │     Host    Parelhas, RN · Brasil
+   │              │     School  IFPB · Informática
+   └──────────────┘     Langs   Python · Java · JavaScript · HTML/CSS · XML
+                        DB      MySQL
+                        IDE     Android Studio · VS Code · IntelliJ IDEA
+                        Tools   Git · GitHub · LibreOffice
+                        Focus   Web · Android
+                        Uptime  aprendendo todo dia
+
+lucas@macedev:~$ _
+```
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,mysql,androidstudio,vscode,idea,git,github,linux,debian&theme=dark" alt="Stack" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=macedo-hub&theme=dark&background=0E1511&ring=2CE46B&fire=2CE46B&currStreakLabel=2CE46B&hide_border=true" alt="Sequência de commits" />
+</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=macedo-hub&layout=compact&hide_border=true&title_color=2CE46B&text_color=E6F2EA&bg_color=0E1511" alt="Linguagens mais usadas" />
+</p>
+
+</details>
+
+<br>
 
 <div align="center">
-<br><p align="center"><b>Visitors Count</b></p>  
-<p align="center"><img align="center" src="https://profile-counter.glitch.me/macedo-hub/count.svg" alt="Visitor Count" /></p> 
-<br></div>
-
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=e4984a&height=120&section=footer"/>
+  <img src="https://komarev.com/ghpvc/?username=macedo-hub&color=2CE46B&style=flat-square&label=visitas" alt="Visitas" />
+  <br><br>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0E1511&height=100&section=footer" alt="" />
+</div>
