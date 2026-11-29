@@ -10,8 +10,6 @@
 
 <br>
 
-<a href="https://macedev-br.github.io/"><b>macedev-br.github.io</b></a>
-
 </div>
 
 <br>
