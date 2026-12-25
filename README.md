@@ -1,108 +1,60 @@
-<div align="center">
-
-<img src="./assets/macedev-logo-horizontal.svg" alt="Macedev" width="360" />
-
-<br>
-
-<a href="https://macedev-br.github.io/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1400&color=2CE46B&center=true&vCenter=true&width=640&height=40&lines=Cria%C3%A7%C3%A3o+de+sites+e+aplicativos;Sites+%C2%B7+Apps+Android+%C2%B7+Tour+360%C2%B0;Direto+de+Parelhas%2C+Rio+Grande+do+Norte" alt="Macedev: criação de sites e aplicativos" />
-</a>
-
-<br>
-
-</div>
-
-<br>
+<a href="https://macedev-br.github.io/"><img src="assets/capa.webp" alt="Macedev. Te ajudo no digital: site, cardápio, catálogo e Instagram da sua loja" width="100%"></a>
 
 ## Oi, eu sou o Lucas
 
-Eu sou o Lucas Emanuel Nóbrega de Macêdo, e a **Macedev** é o meu trabalho com **sites, aplicativos Android e tours virtuais 360°**. Moro em Parelhas (RN), faço o curso técnico em Informática no **IFSertãoPB, Campus Santa Luzia**, e crio projetos simples de usar, bonitos de ver e que funcionam de verdade.
+Moro em Parelhas (RN) e fiz o técnico em Informática no IFSertãoPB, em Santa Luzia. A **Macedev** é o meu trabalho: eu ajudo lojas e serviços daqui e da região a aparecer na internet, com site, cardápio que manda o pedido para o WhatsApp, catálogo e artes para o Instagram.
 
-Quer um site para o seu negócio? Veja o [portfólio](https://macedev-br.github.io/) ou me chame no WhatsApp.
+**[Ver o site](https://macedev-br.github.io/)** · [Chamar no WhatsApp](https://wa.me/558499256483) · [Instagram](https://www.instagram.com/macedev_/) · [E-mail](mailto:macedev.contato@gmail.com)
 
-<br>
-
-## O que eu faço
+## Trabalhos
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <h3><code>&lt;/&gt;</code> Sites</h3>
-      Páginas, cardápios com pedido pelo WhatsApp e sistemas web que funcionam bem no celular e no computador.
+    <td width="50%" valign="top">
+      <a href="https://macedev-br.github.io/lanchebem/"><img src="assets/lanche-bem.webp" alt="Três telas do cardápio da Lanche Bem no celular"></a>
+      <h3>Lanche Bem</h3>
+      Cardápio de uma pizzaria de Parelhas. O cliente abre pelo QR Code da mesa, divide a conta ou pede para entregar, e a mensagem sai pronta no WhatsApp da loja.
+      <br><br>
+      <a href="https://macedev-br.github.io/lanchebem/">Abrir</a> · <a href="https://github.com/macedev-br/lanchebem">Código</a>
     </td>
-    <td width="33%" valign="top">
-      <h3><code>{ }</code> Apps Android</h3>
-      Aplicativos para celular, do protótipo até o app funcionando.
+    <td width="50%" valign="top">
+      <a href="https://macedev-br.github.io/"><img src="assets/site.webp" alt="Site da Macedev no computador e no celular"></a>
+      <h3>Site da Macedev</h3>
+      Uma loja em 3D que se desmonta e vira o site. Em português, inglês e espanhol, com um gato que troca de roupa.
+      <br><br>
+      <a href="https://macedev-br.github.io/">Abrir</a> · <a href="https://github.com/macedev-br/macedev-br.github.io">Código</a>
     </td>
-    <td width="33%" valign="top">
-      <h3><code>&gt;_</code> Tour 360°</h3>
-      Visita virtual do seu espaço, para o cliente conhecer antes de chegar.
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://studay.site.je/"><img src="assets/studay.webp" alt="Ranking do Studay no computador e no celular"></a>
+      <h3>Studay</h3>
+      Plataforma de estudos para o ENEM, com contas, ranking semanal e simulado de 528 questões das provas de 2021 a 2023. Feita em equipe de três.
+      <br><br>
+      <a href="https://studay.site.je/">Abrir</a> · <a href="https://github.com/macedev-br/Studay">Código</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://macedev-br.github.io/mapsif/"><img src="assets/mapsif.webp" alt="Três telas do aplicativo MapsIF"></a>
+      <h3>MapsIF</h3>
+      Aplicativo Android com tour 360° do campus de Santa Luzia, que funciona sem internet. Projeto de conclusão, em dupla com a Iasmim Anahí.
+      <br><br>
+      <a href="https://macedev-br.github.io/mapsif/">Abrir</a> · <a href="https://github.com/macedev-br/mapsif">Código</a>
     </td>
   </tr>
 </table>
 
-<br>
+### Mais projetos
 
-## Vamos conversar?
+- [**Leiturinsta**](https://github.com/macedev-br/leiturinsta): site do projeto de leitura da professora Juliana Dantas, em Parelhas. [Abrir](https://macedev-br.github.io/leiturinsta/)
+- [**SE7E**](https://github.com/macedev-br/se7e): loja de roupas fictícia, feita em equipe na escola. [Abrir](https://macedev-br.github.io/se7e/)
+- [**ConvertAí**](https://github.com/macedev-br/convertai): conversor de temperatura que avisa quando passa do zero absoluto. [Abrir](https://macedev-br.github.io/convertai/)
+- [**VoltIF**](https://github.com/macedev-br/voltif): calculadora de consumo de energia, feita em equipe na escola. [Abrir](https://macedev-br.github.io/voltif/)
+- [**O Guarani**](https://github.com/macedev-br/o-guarani): site que explicava um trabalho exposto no corredor da escola, aberto por QR Code. [Abrir](https://macedev-br.github.io/o-guarani/)
+- [**Algoritmos**](https://github.com/macedev-br/Algoritmos): os exercícios de lógica do curso, resolvidos em Python.
 
-<p align="center">
-  <a href="https://macedev-br.github.io/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-Abrir-0E1511?style=for-the-badge&logo=githubpages&logoColor=2CE46B" alt="Abrir o portfólio" /></a>
-  <a href="https://wa.me/558499256483"><img src="https://img.shields.io/badge/WhatsApp-Chamar-2CE46B?style=for-the-badge&logo=whatsapp&logoColor=070A08" alt="Chamar no WhatsApp" /></a>
-  <a href="mailto:macedev.contato@gmail.com"><img src="https://img.shields.io/badge/E--mail-Enviar-0E1511?style=for-the-badge&logo=gmail&logoColor=2CE46B" alt="Enviar e-mail" /></a>
-  <a href="https://www.instagram.com/macedev_/"><img src="https://img.shields.io/badge/Instagram-%40macedev__-0E1511?style=for-the-badge&logo=instagram&logoColor=2CE46B" alt="Instagram @macedev_" /></a>
-</p>
+## Com o que eu trabalho
 
-<br>
-
-## Projetos
-
-| Projeto | O que é | Feito com |
-|---|---|---|
-| [**Macedev**](https://github.com/macedev-br/macedev-br.github.io) · [ver o site](https://macedev-br.github.io/) | Este portfólio, em português, inglês e espanhol, com crachá interativo e tour 360° | HTML · CSS · JavaScript |
-| [**Studay**](https://github.com/macedev-br/Studay) · [ver o site](https://studay.site.je/) | Plataforma de estudos para o ENEM, com ranking, simulados e flashcards | PHP · MySQL · JavaScript |
-| [**MapsIF**](https://github.com/macedev-br/mapsif) · [ver o site](https://macedev-br.github.io/mapsif/) | Aplicativo Android com tour 360° do campus do IFPB Santa Luzia | Java · Android |
-| [**ConvertAí**](https://github.com/macedev-br/convertai) | Conversor de temperatura entre Celsius, Fahrenheit e Kelvin | HTML · CSS · JavaScript |
-| [**O Guarani**](https://github.com/macedev-br/o-guarani) | Site de apoio a um trabalho escolar sobre o livro de José de Alencar | HTML · CSS · JavaScript |
-| [**Algoritmos**](https://github.com/macedev-br/Algoritmos) | Exercícios de lógica de programação do curso de Informática | Python |
-
-<br>
-
-<details>
-<summary><b>&gt;_ Para quem é da área</b> · stack e detalhes técnicos <code>$ fetch</code></summary>
-<br>
-
-```
-lucas@macedev:~$ fetch
-
-   ┌──────────────┐     lucas@macedev
-   │ >_           │     --------------------------------------
-   │              │     OS      Debian GNU/Linux
-   │   macedev    │     Host    Parelhas, RN · Brasil
-   │              │     School  IFSertãoPB · Informática
-   └──────────────┘     Langs   Python · Java · JavaScript · PHP · HTML/CSS
-                        DB      MySQL
-                        IDE     Android Studio · VS Code · IntelliJ IDEA
-                        Tools   Git · GitHub · LibreOffice
-                        Focus   Web · Android
-                        Uptime  aprendendo todo dia
-
-lucas@macedev:~$ _
-```
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js,php,html,css,mysql,androidstudio,vscode,idea,git,github,linux,debian&theme=dark" alt="Stack" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=macedev-br&theme=dark&background=0E1511&ring=2CE46B&fire=2CE46B&currStreakLabel=2CE46B&hide_border=true" alt="Sequência de commits" />
-</p>
-
-</details>
-
-<br>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=macedev-br&color=2CE46B&style=flat-square&label=visitas" alt="Visitas" />
-  <br><br>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0E1511&height=100&section=footer" alt="" />
-</div>
+- **Sites:** HTML, CSS, JavaScript e Three.js
+- **Sistemas:** PHP e MySQL
+- **Aplicativos:** Java, no Android
+- **No dia a dia:** Git, VS Code e Android Studio
